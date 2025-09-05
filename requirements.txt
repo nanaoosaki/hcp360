@@ -1,0 +1,33 @@
+# Core Dependencies
+python-dotenv==1.0.1
+gradio==4.44.0
+openai==1.35.14
+agno==0.2.5
+
+# Data Processing & Visualization
+pandas==2.2.2
+plotly==5.24.0
+
+# Background Task Scheduling
+apscheduler==3.10.4
+
+# Pydantic for Data Validation (Pattern B schemas)
+pydantic==2.11.7
+
+# Vector Database Support (ChromaDB for Windows compatibility)
+chromadb==1.0.15
+
+# Multi-modal Health Logger Dependencies
+python-magic==0.4.27
+python-magic-bin==0.4.14  # Windows-specific binaries for file type detection
+
+# Optional Dependencies
+# piexif==1.1.3  # For future EXIF data stripping
+
+# Standard Library Enhancements (usually included with Python but listed for clarity)
+# uuid - built-in
+# json - built-in  
+# datetime - built-in
+# pathlib - built-in
+# typing - built-in
+# sqlite3 - built-in
